@@ -1,6 +1,6 @@
 # Tsuka / tsuka471
 
-早稲田大学 基幹理工学部 情報理工学科
+早稲田大学基幹理工学部情報理工学科
 
 ## Tech Stack & Learning
 
