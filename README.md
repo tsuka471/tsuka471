@@ -26,5 +26,5 @@ Git / GitHub / VS Code
 
 ### Interests
 
-Backend / API Design / RAG / Robotics
+Distributed Computing / Cloud & Edge Networking / Backend Engineering / AI Infrastructure / RAG / Robotics
 
