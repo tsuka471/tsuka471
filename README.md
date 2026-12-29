@@ -8,9 +8,9 @@
 
 ### Languages
 
-[![Python, C and Java](https://skillicons.dev/icons?i=python,c,java&theme=light)](https://skillicons.dev)
+[![Python, C, Java and Ruby](https://skillicons.dev/icons?i=python,c,java,ruby&theme=light)](https://skillicons.dev)
 
-Python / C / Java
+Python / C / Java / Ruby
 
 ### Cloud & Infrastructure
 
